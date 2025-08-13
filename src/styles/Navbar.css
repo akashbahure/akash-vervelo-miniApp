@@ -1,0 +1,20 @@
+.navbar {
+    background-color: #1a1b1e; 
+    padding: 1rem 2rem;
+    display: flex;
+    justify-content: flex-end;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15);
+    gap: 12px;
+  }
+  
+  .nav-btn {
+    color: white;
+    padding: 12px;
+    text-decoration: none;
+    transition: background-color 0.3s ease;
+  }
+  
+  .nav-btn:hover {
+    text-decoration: underline;
+  }
+  

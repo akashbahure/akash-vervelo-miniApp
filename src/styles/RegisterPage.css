@@ -1,0 +1,35 @@
+.register-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 2rem 1rem;
+  }
+  
+  .register-form {
+    background: #f5f6f5; 
+    border: 1px solid #d1d5db; 
+    border-radius: 6px;
+    padding: 1.5rem;
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+    width: 100%;
+    max-width: 360px; 
+  }
+  
+  .register-form label {
+    font-weight: 600;
+    font-size: 0.9rem;
+    color: #2d3748; 
+    margin-bottom: 0.25rem;
+    font-family: 'Inter', sans-serif; 
+  }
+  
+  .submit-btn {
+    margin-top: 1.25rem;
+ 
+  }
+  
+  @media (max-width: 480px) {
+    .register-form {
+      padding: 1rem;
+    }
+  }

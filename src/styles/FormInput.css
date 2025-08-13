@@ -1,0 +1,48 @@
+/* Root container spacing */
+.form-input {
+    margin-bottom: 1rem;
+  }
+  
+  /* Label styling */
+  .form-input-label {
+    font-size: 0.95rem;
+    font-weight: 600;
+    color: #374151; /* Gray-700 */
+    margin-bottom: 0.25rem;
+    display: block;
+  }
+  
+  /* Input box */
+  .form-input-field {
+    width: 100%;
+    padding: 0.6rem 0.75rem;
+    border: 2px solid #e5e7eb; /* Gray-200 */
+    border-radius: 0.5rem;
+    font-size: 0.95rem;
+    color: #111827; /* Gray-900 */
+    background-color: white;
+    transition: all 0.2s ease-in-out;
+    outline: none;
+  }
+  
+  /* Hover and focus states */
+  .form-input-field:hover {
+    border-color: #d1d5db; /* Gray-300 */
+  }
+  
+  .form-input-field:focus {
+    border-color: #3b82f6; /* Blue-500 */
+    box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.3); /* Blue ring */
+  }
+  
+  /* Error state */
+  .form-input-field.error {
+    border-color: #ef4444; /* Red-500 */
+  }
+  
+  .form-input-error {
+    color: #dc2626; /* Red-600 */
+    font-size: 0.85rem;
+    margin-top: 0.25rem;
+  }
+  
